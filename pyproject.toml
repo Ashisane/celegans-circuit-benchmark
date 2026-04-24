@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "celegans-circuit-benchmark"
+version = "0.1.0"
+description = "Isolated c302 stage-8 circuit benchmark for the MDG and KENTA collaboration."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pyNeuroML>=0.14",
+]
+
+[project.scripts]
+celegans-circuit-benchmark = "celegans_circuit_benchmark.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

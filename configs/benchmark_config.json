@@ -1,0 +1,72 @@
+{
+  "benchmark_name": "MDG KENTA c302 circuit benchmark",
+  "stage": 8,
+  "parameters": "C0_GradedSynapse2",
+  "simulation": {
+    "delay_ms": 50.0,
+    "stimulation_duration_ms": 200.0,
+    "simulation_duration_ms": 500.0,
+    "dt_ms": 0.05
+  },
+  "requested_circuit_neurons": [
+    "ALML",
+    "ALMR",
+    "PVML",
+    "PVMR",
+    "PVM",
+    "AVM",
+    "AVAL",
+    "AVAR",
+    "AVDL",
+    "AVDR",
+    "AVBL",
+    "AVBR",
+    "PVCL",
+    "PVCR"
+  ],
+  "bilateral_pairs": [
+    ["AVAL", "AVAR"],
+    ["AVBL", "AVBR"],
+    ["PVCL", "PVCR"]
+  ],
+  "backward_neurons": ["AVAL", "AVAR", "AVDL", "AVDR"],
+  "forward_neurons": ["AVBL", "AVBR", "PVCL", "PVCR"],
+  "perturbations": {
+    "P1_baseline": {
+      "net_id": "KENTA_P1_baseline",
+      "stimulated": ["ALML", "ALMR"],
+      "lesioned": [],
+      "amplitude_pA": 2.0
+    },
+    "P2_AVAL_lesion": {
+      "net_id": "KENTA_P2_AVAL_lesion",
+      "stimulated": ["ALML", "ALMR"],
+      "lesioned": ["AVAL"],
+      "amplitude_pA": 2.0
+    },
+    "P3_unilateral_touch": {
+      "net_id": "KENTA_P3_unilateral",
+      "stimulated": ["ALML"],
+      "lesioned": [],
+      "amplitude_pA": 2.0
+    },
+    "P1_low": {
+      "net_id": "KENTA_P1_low",
+      "stimulated": ["ALML", "ALMR"],
+      "lesioned": [],
+      "amplitude_pA": 0.5
+    },
+    "P2_low": {
+      "net_id": "KENTA_P2_low",
+      "stimulated": ["ALML", "ALMR"],
+      "lesioned": ["AVAL"],
+      "amplitude_pA": 0.5
+    },
+    "P3_low": {
+      "net_id": "KENTA_P3_low",
+      "stimulated": ["ALML"],
+      "lesioned": [],
+      "amplitude_pA": 0.5
+    }
+  }
+}
