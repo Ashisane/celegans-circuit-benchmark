@@ -1,0 +1,7 @@
+label,amplitude_pA,mean_peak_response_native_units,metric2_mean_percent_depolarization,metric3_directional_selectivity_ratio,metric4_mean_bilateral_symmetry_index
+P1_baseline,2.0,-10.2369,79.053757,0.986194,0.021916
+P2_AVAL_lesion,2.0,-10.4006,78.718865,0.989015,0.032869
+P3_unilateral_touch,2.0,-35.6779,26.994703,0.902291,0.127437
+P1_low,0.5,-42.6479,12.732517,1.216218,0.00941
+P2_low,0.5,-42.4565,13.12384,1.31904,0.014068
+P3_low,0.5,-43.6825,10.615626,1.061021,0.007835
